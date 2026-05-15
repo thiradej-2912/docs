@@ -19,7 +19,14 @@
     }
   },
   "fonts": {
-    "family": "Kanit"
+    "heading": {
+      "family": "Kanit",
+      "weight": 400
+    },
+    "body": {
+      "family": "Kanit",
+      "weight": 300
+    }
   },
   "favicon": "/favicon.svg",
   "navigation": {
